@@ -100,7 +100,7 @@ Connection options include `host`, `port` (default `4370`), `password`, `timeout
 
 ZK-Wire negotiates encrypted sessions independently of the legacy Comm Key authentication path; firmware that requires additional configured-key authentication has not yet been validated. Other device models may use different record layouts or protocol variants. **Tested a different device?** Help the community by adding your results to [TESTED_DEVICES.md](TESTED_DEVICES.md) via a pull request or opening a [compatibility report](https://github.com/aash591/ZK-Wire/issues/new). Live event subscriptions and ADMS/PUSH are not implemented.
 
-All currently implemented functions have been tested on both an older legacy and a newer encrypted X2008 terminal. See [Tested Devices](TESTED_DEVICES.md) for their platforms and firmware.
+Tested devices include legacy and encrypted X2008 terminals and a separate iFace unit that reports X2008. See [Tested Devices](TESTED_DEVICES.md) for platforms and firmware.
 
 ## Important notes
 

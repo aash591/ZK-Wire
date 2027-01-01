@@ -95,12 +95,12 @@ Connection options include `host`, `port` (default `4370`), `password`, `timeout
 | --- | --- |
 | Node.js 18+ | Declared minimum; CI tests Node 22 and 24 on Windows and Ubuntu |
 | Legacy standalone protocol | Verified on X2008 (`ZMM220_TFT`), including Comm Key authentication |
-| Encrypted standalone protocol | Verified on X2008 (`ZLM60_TFT` and `ZAM70_TFT`); see [tested devices](TESTED_DEVICES.md) |
+| Encrypted standalone protocol | Verified on X2008 (`ZLM60_TFT`) and eSSL AiFace Orcus (`ZAM70_TFT`); see [tested devices](TESTED_DEVICES.md) |
 | Encrypted devices with a nonzero Comm Key | Not yet verified on hardware |
 
 ZK-Wire negotiates encrypted sessions independently of the legacy Comm Key authentication path; firmware that requires additional configured-key authentication has not yet been validated. Other device models may use different record layouts or protocol variants. **Tested a different device?** Help the community by adding your results to [TESTED_DEVICES.md](TESTED_DEVICES.md) via a pull request or opening a [compatibility report](https://github.com/aash591/ZK-Wire/issues/new). Live event subscriptions and ADMS/PUSH are not implemented.
 
-Tested devices include one legacy and two encrypted terminals that report model X2008. See [Tested Devices](TESTED_DEVICES.md) for platforms and firmware.
+Tested devices include two X2008 units and an eSSL AiFace Orcus that also reports X2008. See [Tested Devices](TESTED_DEVICES.md) for platforms and firmware.
 
 ## Important notes
 

@@ -1,16 +1,18 @@
-# ZKWire
+# ZK-Wire
 
-[![Tests](https://github.com/aash591/ZKWire/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/aash591/ZKWire/actions/workflows/test.yml)
+[![Tests](https://github.com/aash591/ZK-Wire/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/aash591/ZK-Wire/actions/workflows/test.yml)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**A standalone Node.js client for ZKTeco and eSSL attendance terminals, with native support for legacy and newer encrypted TCP communication.**
+**Native Node.js library for ZKTeco and eSSL biometric attendance devices, supporting encrypted TCP communication, user management, fingerprints and attendance logs without vendor SDKs or DLLs.**
 
-ZKWire connects directly to compatible terminals over a local network. It provides a JavaScript API for attendance records, device users, fingerprint templates, and device administration without relying on the Windows COM SDK, vendor DLLs, or a separate middleware service.
+ZK-Wire connects directly to compatible terminals over a local network. It provides a JavaScript API for attendance records, device users, fingerprint templates, and device administration without relying on the Windows COM SDK, vendor DLLs, or a separate middleware service.
 
 The client uses only built-in Node.js modules. It is designed for integration into HRMS, payroll, and attendance applications running on Windows, Linux, or containers.
 
-> **Development preview — v0.1.0.** The source is available for review on GitHub. ZKWire is available under the MIT License and is not yet published to npm. Firmware compatibility is limited to verified devices; this is not an official vendor SDK.
+> **Development preview — v0.1.0.** The source is available for review on GitHub. ZK-Wire is available under the MIT License and is not yet published to npm. Firmware compatibility is limited to verified devices; this is not an official vendor SDK.
+
+> ⭐ **Found ZK-Wire useful?** [Star the repository](https://github.com/aash591/ZK-Wire) to help other developers discover it. Share a compatibility report, report a bug, or [contribute an improvement](CONTRIBUTING.md).
 
 ## Features
 
@@ -40,21 +42,21 @@ Other firmware and device models may behave differently. Docker and Linux deploy
 Install the development preview directly from GitHub:
 
 ```bash
-npm install github:aash591/ZKWire
+npm install github:aash591/ZK-Wire
 ```
 
 Or clone the source for local development:
 
 ```bash
-git clone https://github.com/aash591/ZKWire.git
-cd ZKWire
+git clone https://github.com/aash591/ZK-Wire.git
+cd ZK-Wire
 npm test
 ```
 
 To consume the local package from a Node.js application:
 
 ```bash
-npm install /path/to/ZKWire
+npm install /path/to/ZK-Wire
 ```
 
 The package name is `zk-wire`. Public npm installation will be available only after an npm release is published.
@@ -161,7 +163,7 @@ Raw table downloads support `collect: false` to avoid retaining the complete bin
 
 ## Security considerations
 
-- Use ZKWire only with devices you own or are authorized to administer. It does not provide password recovery or unrestricted access to arbitrary terminals.
+- Use ZK-Wire only with devices you own or are authorized to administer. It does not provide password recovery or unrestricted access to arbitrary terminals.
 - Legacy sessions are plaintext. Use a trusted LAN or VPN, and do not expose the terminal port to the public internet.
 - Newer supported sessions negotiate RSA/AES transport. This is not TLS; pin a device public-key fingerprint obtained through a trusted process if you need peer verification.
 - The encrypted connection path has only been verified with a zero/unconfigured Comm Key. Do not assume that encrypted firmware requiring separate configured-key authentication is supported.
@@ -180,7 +182,7 @@ GitHub Actions runs the synthetic test suite and package checks on Windows and U
 
 ### Reporting compatibility issues
 
-Open a [GitHub issue](https://github.com/aash591/ZKWire/issues) with the device model, firmware version, runtime, operation, and sanitized error message. Do not post communication keys, private addresses, biometric data, raw captures, or vendor binaries.
+Open a [GitHub issue](https://github.com/aash591/ZK-Wire/issues) with the device model, firmware version, runtime, operation, and sanitized error message. Do not post communication keys, private addresses, biometric data, raw captures, or vendor binaries.
 
 ## Roadmap
 
@@ -192,4 +194,4 @@ Open a [GitHub issue](https://github.com/aash591/ZKWire/issues) with the device 
 
 ## License and attribution
 
-ZKWire is released under the [MIT License](LICENSE). Contributions, compatibility reports, and documentation improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). ZKWire is an independent interoperability project maintained by [aash591](https://github.com/aash591); it is not affiliated with or endorsed by ZKTeco or eSSL. Manufacturer names are used to identify compatible devices.
+ZK-Wire is released under the [MIT License](LICENSE). Contributions, compatibility reports, and documentation improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). ZK-Wire is an independent interoperability project maintained by [aash591](https://github.com/aash591); it is not affiliated with or endorsed by ZKTeco or eSSL. Manufacturer names are used to identify compatible devices.

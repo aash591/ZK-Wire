@@ -1,4 +1,4 @@
-# Contributing to ZKWire
+# Contributing to ZK-Wire
 
 Thank you for helping make attendance device integration accessible to more developers. Contributions of every size are welcome, especially compatibility reports, documentation corrections, and reproducible regression tests.
 
@@ -8,13 +8,13 @@ Thank you for helping make attendance device integration accessible to more deve
 - Improve transport reliability, error handling, record parsers, or streaming performance.
 - Add synthetic protocol tests, TypeScript declarations, or integration examples.
 - Improve the documentation for supported environments.
-- Suggest new features or clarify protocol differences in [Issues](https://github.com/aash591/ZKWire/issues).
+- Suggest new features or clarify protocol differences in [Issues](https://github.com/aash591/ZK-Wire/issues).
 
 You don't need access to a physical terminal to contribute. The default test suite uses simulated devices.
 
 ## Getting started
 
-1. Fork [aash591/ZKWire](https://github.com/aash591/ZKWire) and clone your fork.
+1. Fork [aash591/ZK-Wire](https://github.com/aash591/ZK-Wire) and clone your fork.
 2. Create a focused branch, for example `fix/attendance-parser`.
 3. Make your change and add a regression test where appropriate.
 4. Run the checks below and open a pull request describing what you changed and verified.
@@ -25,7 +25,7 @@ npm run check
 npm run pack:check
 ```
 
-Use Node.js 22 or 24 to match CI. ZKWire has no third-party runtime dependencies. Prefer minimal changes, existing coding conventions, and built-in Node.js modules unless a dependency is clearly justified.
+Use Node.js 22 or 24 to match CI. ZK-Wire has no third-party runtime dependencies. Prefer minimal changes, existing coding conventions, and built-in Node.js modules unless a dependency is clearly justified.
 
 ## Compatibility reports
 

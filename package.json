@@ -1,7 +1,7 @@
 {
   "name": "zk-wire",
   "version": "0.1.0",
-  "description": "Unofficial native Node.js client for authorized ZKTeco/eSSL attendance terminals, including encrypted transport.",
+  "description": "Native Node.js library for ZKTeco and eSSL biometric attendance devices, supporting encrypted TCP communication, user management, fingerprints and attendance logs without vendor SDKs or DLLs.",
   "private": true,
   "license": "MIT",
   "main": "src/index.js",
@@ -30,11 +30,11 @@
     "nodejs"
   ],
   "repository": {
-    "url": "git+https://github.com/aash591/ZKWire.git",
+    "url": "git+https://github.com/aash591/ZK-Wire.git",
     "type": "git"
   },
-  "homepage": "https://github.com/aash591/ZKWire#readme",
+  "homepage": "https://github.com/aash591/ZK-Wire#readme",
   "bugs": {
-    "url": "https://github.com/aash591/ZKWire/issues"
+    "url": "https://github.com/aash591/ZK-Wire/issues"
   }
 }

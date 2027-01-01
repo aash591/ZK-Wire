@@ -1,0 +1,40 @@
+{
+  "name": "zk-wire",
+  "version": "0.1.0",
+  "description": "Unofficial native Node.js client for authorized ZKTeco/eSSL attendance terminals, including encrypted transport.",
+  "private": true,
+  "license": "UNLICENSED",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "check": "node -e \"require('./src')\"",
+    "example:status": "node examples/status.js",
+    "example:users": "node examples/download-users.js",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "zkteco",
+    "essl",
+    "attendance",
+    "biometric",
+    "device-protocol",
+    "nodejs"
+  ],
+  "repository": {
+    "url": "git+https://github.com/aash591/ZKWire.git",
+    "type": "git"
+  },
+  "homepage": "https://github.com/aash591/ZKWire#readme",
+  "bugs": {
+    "url": "https://github.com/aash591/ZKWire/issues"
+  }
+}

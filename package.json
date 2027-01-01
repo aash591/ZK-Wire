@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Unofficial native Node.js client for authorized ZKTeco/eSSL attendance terminals, including encrypted transport.",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "main": "src/index.js",
   "type": "commonjs",
   "engines": {

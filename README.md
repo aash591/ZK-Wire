@@ -2,13 +2,15 @@
 
 [![Tests](https://github.com/aash591/ZKWire/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/aash591/ZKWire/actions/workflows/test.yml)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **A standalone Node.js client for ZKTeco and eSSL attendance terminals, with native support for legacy and newer encrypted TCP communication.**
 
 ZKWire connects directly to compatible terminals over a local network. It provides a JavaScript API for attendance records, device users, fingerprint templates, and device administration without relying on the Windows COM SDK, vendor DLLs, or a separate middleware service.
 
 The client uses only built-in Node.js modules. It is designed for integration into HRMS, payroll, and attendance applications running on Windows, Linux, or containers.
 
-> **Development preview — v0.1.0.** The source is available for review on GitHub. An open-source license has not yet been selected, and the package is not published to npm. Firmware compatibility is limited to verified devices; this is not an official vendor SDK.
+> **Development preview — v0.1.0.** The source is available for review on GitHub. ZKWire is available under the MIT License and is not yet published to npm. Firmware compatibility is limited to verified devices; this is not an official vendor SDK.
 
 ## Features
 
@@ -33,9 +35,15 @@ The client uses only built-in Node.js modules. It is designed for integration in
 
 Other firmware and device models may behave differently. Docker and Linux deployments do not require vendor binaries, but the network must allow the configured terminal service. Live event subscriptions and ADMS/PUSH are not currently implemented.
 
-## Installation (development preview)
+## Installation
 
-For the maintainer or authorized testers, use the local source checkout:
+Install the development preview directly from GitHub:
+
+```bash
+npm install github:aash591/ZKWire
+```
+
+Or clone the source for local development:
 
 ```bash
 git clone https://github.com/aash591/ZKWire.git
@@ -184,4 +192,4 @@ Open a [GitHub issue](https://github.com/aash591/ZKWire/issues) with the device 
 
 ## License and attribution
 
-ZKWire is currently a source-available development preview with no open-source license granted. Licensing is pending. ZKWire is an independent interoperability project maintained by [aash591](https://github.com/aash591); it is not affiliated with or endorsed by ZKTeco or eSSL. Manufacturer names are used to identify compatible devices.
+ZKWire is released under the [MIT License](LICENSE). Contributions, compatibility reports, and documentation improvements are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). ZKWire is an independent interoperability project maintained by [aash591](https://github.com/aash591); it is not affiliated with or endorsed by ZKTeco or eSSL. Manufacturer names are used to identify compatible devices.

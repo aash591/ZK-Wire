@@ -12,7 +12,8 @@
   "files": [
     "src",
     "examples",
-    "README.md"
+    "README.md",
+    "TESTED_DEVICES.md"
   ],
   "scripts": {
     "test": "node --test test/*.test.js",
